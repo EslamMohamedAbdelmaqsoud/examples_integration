@@ -1,0 +1,29 @@
+<odoo>
+    <record id="tv_tree_tree" model="ir.ui.view">
+        <field name="name">tv.tree</field>
+        <field name="model">television.search</field>
+        <field name="arch" type="xml">
+            <tree create="false">
+                <field name="show_id"/>
+                <field name="name"/>
+                <field name="language"/>
+                <field name="genres"/>
+                <field name="rating"/>
+            </tree>
+        </field>
+    </record>
+
+
+    <!-- Window Action to open the TV Shows tree view -->
+    <record id="television_action" model="ir.actions.act_window">
+        <field name="name">TV Shows</field>
+        <field name="res_model">television.search</field>
+        <field name="view_mode">tree</field>
+    </record>
+
+    <!-- Menu item -->
+    <menuitem id="television_search_menu_item"
+              name="TV Shows "
+              action="television_action"
+              parent="television_menu"/>
+</odoo>

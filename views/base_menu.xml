@@ -11,5 +11,20 @@
               name="Dog Breed Management"
               parent="simple_integration_root_menu"/>
 
+    <!-- (Pokemon) Sub Menu Items Of Root -->
+    <menuitem id="pokemon_menu"
+              name="Pokemon Management"
+              parent="simple_integration_root_menu"/>
+
+    <!-- (University) Sub Menu Items Of Root -->
+    <menuitem id="university_menu"
+              name="University Management"
+              parent="simple_integration_root_menu"/>
+
+    <!-- (Television) Sub Menu Items Of Root -->
+    <menuitem id="television_menu"
+              name="Television Management"
+              parent="simple_integration_root_menu"/>
+
 
 </odoo>

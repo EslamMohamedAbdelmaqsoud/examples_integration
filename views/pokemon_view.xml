@@ -45,5 +45,8 @@
         <field name="view_mode">kanban,tree,form</field>
     </record>
 
-    <menuitem id="menu_pokemon_root" name="PokeAPI" action="action_pokemon" parent="simple_integration_root_menu"/>
+    <menuitem id="pokemon_menu_item"
+              name="Pokemon API"
+              action="action_pokemon"
+              parent="pokemon_menu"/>
 </odoo>

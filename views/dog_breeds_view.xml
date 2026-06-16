@@ -37,15 +37,17 @@
     </record>
 
     <!--  (Action) -->
-    <record id="action_dog_breed" model="ir.actions.act_window">
+    <record id="dog_breed_action" model="ir.actions.act_window">
         <field name="name">Dog Breeds Api</field>
         <field name="res_model">dog.breeds</field>
         <field name="view_mode">tree,form</field>
     </record>
 
     <!-- (Menu Item) -->
-    <menuitem id="menu_dog_breed_sub" name="List of breeds" parent="dog_breed_menu"
-              action="action_dog_breed"
+    <menuitem id="dog_breed_menu_item"
+              name="List of breeds"
+              parent="dog_breed_menu"
+              action="dog_breed_action"
               sequence="10"/>
 
 </odoo>

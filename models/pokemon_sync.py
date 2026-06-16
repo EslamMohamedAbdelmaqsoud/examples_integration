@@ -12,7 +12,6 @@ class PokemonSync(models.Model):
     image_url = fields.Char('Image URL')
 
     def action_fetch_pokemon(self):
-        # سنقوم بجلب أول 20 بوكيمون كمثال
         for i in range(1, 21):
             url = f"https://pokeapi.co/api/v2/pokemon/{i}"
             try:
@@ -20,13 +19,12 @@ class PokemonSync(models.Model):
                 if res.status_code == 200:
                     data = res.json()
 
-                    # البحث عن البوكيمون إذا كان موجوداً لتحديثه، وإلا نقوم بإنشائه
                     existing = self.search([('pokemon_id', '=', data.get('id'))], limit=1)
                     vals = {
                         'pokemon_id': data.get('id'),
                         'name': data.get('name').capitalize(),
                         'weight': data.get('weight'),
-                        'image_url': data.get('sprites').get('front_default'),  # الوصول لبيانات متداخلة
+                        'image_url': data.get('sprites').get('front_default'),
                     }
 
                     if existing:
